@@ -1,0 +1,52 @@
+/* Write your CSS here */
+.each-similar-item {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 0px;
+  padding: 0px;
+}
+
+.similar-item-img-con {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.similar-item-img-con img {
+  width: 100%;
+  border-radius: 6px;
+}
+.each-similar-item h1 {
+  font-size: 19px;
+}
+.each-similar-item p {
+  font-size: 14px;
+}
+.similar-item-description p,
+.similar-item-description h1 {
+  padding: 0;
+  margin: 0;
+}
+.similar-item-description {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1vh;
+  padding: 10px 10px;
+}
+
+.price-rating-similar-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 2vh;
+}
+
+@media (min-width: 768px) {
+  .each-similar-item {
+    width: 350px;
+  }
+}

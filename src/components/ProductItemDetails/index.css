@@ -1,0 +1,131 @@
+/* Write your CSS here */
+.failure-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+button {
+  cursor: pointer;
+}
+
+.failure-container img {
+  width: 50%;
+}
+.success-container-bg {
+  padding: 20px 20px;
+}
+.specific-product-bg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.product-img-container {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.product-img-container img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 6px;
+}
+.specific-product-description {
+  flex: 1;
+  align-self: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.specific-product-description h1 {
+  font-size: 23px;
+}
+.rating-and-reviews-container {
+  display: flex;
+  align-items: center;
+  gap: 2vh;
+}
+.rating-and-reviews-container p {
+  font-size: 13px;
+}
+.rating-con {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1vh;
+  background-color: #3b82f6;
+  padding: 3px 20px;
+  border-radius: 4px;
+}
+
+.rating-con img {
+  width: 20px;
+}
+.rating-con span {
+  font-size: large;
+  color: #fff;
+  font-weight: bolder;
+}
+
+.desc-text {
+  font-weight: lighter;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.lighter-text {
+  font-weight: 300;
+}
+
+.cart-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: transparent;
+}
+
+.inc-or-dec-cart-container {
+  display: flex;
+  align-items: center;
+  gap: 4vh;
+}
+
+.btn-c {
+  background-color: #3b82f6;
+  border-radius: 4px;
+  border: none;
+  color: #ffffff;
+  padding: 10px 15px;
+  margin-right: auto;
+}
+.similar-products-container {
+  margin-top: 50px;
+}
+.similar-products-list {
+  padding-left: 0px;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.add-to-cart-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+@media (min-width: 768px) {
+  .success-container-bg {
+    padding: 20px 70px;
+  }
+  .specific-product-bg {
+    flex-direction: row;
+  }
+}
